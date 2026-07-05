@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const RAPIDAPI_KEY = '65d52fdba4msh1ebf77b769b11efp15acbajsn62fa512fbdee';
+const RAPIDAPI_KEY = process.env.REACT_APP_RAPIDAPI_KEY;
 
 // Cricket API
 const cricketHeaders = {
