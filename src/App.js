@@ -1,24 +1,45 @@
-import logo from './logo.svg';
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route, useNavigate, useLocation } from 'react-router-dom';
+import Landing from './pages/Landing';
+import Cricket from './pages/Cricket';
+import Football from './pages/Football';
 import './App.css';
+
+function NavBar() {
+  const navigate = useNavigate();
+  const location = useLocation();
+
+  if (location.pathname === '/') return null;
+
+  return (
+    <nav className="navbar">
+      <div className="nav-logo" onClick={() => navigate('/')}>ScoreZone</div>
+      <div className="nav-links">
+        <button
+          className={location.pathname === '/cricket' ? 'nav-btn active' : 'nav-btn'}
+          onClick={() => navigate('/cricket')}>
+          Cricket
+        </button>
+        <button
+          className={location.pathname === '/football' ? 'nav-btn active' : 'nav-btn'}
+          onClick={() => navigate('/football')}>
+          Football
+        </button>
+      </div>
+    </nav>
+  );
+}
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <NavBar />
+      <Routes>
+        <Route path="/" element={<Landing />} />
+        <Route path="/cricket" element={<Cricket />} />
+        <Route path="/football" element={<Football />} />
+      </Routes>
+    </Router>
   );
 }
 

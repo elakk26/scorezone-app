@@ -1,0 +1,240 @@
+.fb-container {
+  min-height: 100vh;
+  background-color: #0d1117;
+  color: #ffffff;
+  padding: 16px;
+  max-width: 700px;
+  margin: 0 auto;
+  font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.back-btn {
+  background: none;
+  border: 1px solid #30363d;
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  margin-bottom: 16px;
+}
+
+.back-btn:hover {
+  background-color: #21262d;
+}
+
+.fb-search-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.fb-search {
+  flex: 1;
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #ffffff;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.fb-search::placeholder {
+  color: #8b949e;
+}
+
+.fb-search:focus {
+  border-color: #58a6ff;
+}
+
+.fb-live-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: #8b949e;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.fb-live-toggle input {
+  width: 36px;
+  height: 18px;
+  accent-color: #1f6feb;
+  cursor: pointer;
+}
+
+.fb-date-tabs {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  margin-bottom: 16px;
+  scrollbar-width: none;
+}
+
+.fb-date-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.fb-date-tab {
+  flex: 1;
+  min-width: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 4px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s;
+  border: 1px solid transparent;
+}
+
+.fb-date-tab:hover {
+  background-color: #161b22;
+}
+
+.fb-date-tab.active {
+  background-color: #ffffff;
+  color: #0d1117;
+}
+
+.fb-date-day {
+  font-size: 0.7rem;
+  color: #8b949e;
+}
+
+.fb-date-tab.active .fb-date-day {
+  color: #57606a;
+}
+
+.fb-date-num {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.fb-date-month {
+  font-size: 0.7rem;
+  color: #8b949e;
+}
+
+.fb-date-tab.active .fb-date-month {
+  color: #57606a;
+}
+
+.fb-date-today {
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 8px 0;
+}
+
+.fb-league-section {
+  margin-bottom: 14px;
+  background-color: #161b22;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #21262d;
+}
+
+.fb-league-header {
+  padding: 10px 14px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  background-color: #21262d;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #c9d1d9;
+}
+
+.fb-match-row {
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
+  border-top: 1px solid #21262d;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.fb-match-row:hover {
+  background-color: #1c2128;
+}
+
+.fb-match-status {
+  width: 56px;
+  font-size: 0.75rem;
+  color: #8b949e;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.fb-status-live {
+  color: #f85149;
+}
+
+.fb-live-dot {
+  width: 6px;
+  height: 6px;
+  background-color: #f85149;
+  border-radius: 50%;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.4; }
+  100% { opacity: 1; }
+}
+
+.fb-match-teams {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fb-team-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fb-team-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fb-team-logo {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.fb-team-name {
+  font-size: 0.88rem;
+  color: #e6edf3;
+}
+
+.fb-team-score {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #8b949e;
+  min-width: 24px;
+  text-align: right;
+}
+
+.fb-winner {
+  color: #ffffff;
+}
+
+.fb-loading, .fb-no-data {
+  text-align: center;
+  color: #8b949e;
+  padding: 60px 20px;
+}

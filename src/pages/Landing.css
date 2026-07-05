@@ -1,0 +1,63 @@
+.landing-container {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #0d1117;
+  color: #ffffff;
+  padding: 20px;
+}
+
+.landing-content {
+  text-align: center;
+}
+
+.landing-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.landing-subtitle {
+  color: #8b949e;
+  font-size: 1rem;
+  margin-bottom: 40px;
+}
+
+.sport-cards {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.sport-card {
+  background-color: #161b22;
+  border: 1px solid #21262d;
+  border-radius: 16px;
+  padding: 40px 50px;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 200px;
+}
+
+.sport-card:hover {
+  border-color: #58a6ff;
+  transform: translateY(-4px);
+}
+
+.sport-icon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.sport-card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.sport-card p {
+  color: #8b949e;
+  font-size: 0.85rem;
+}
